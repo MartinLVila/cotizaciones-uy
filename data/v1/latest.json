@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T10:59:08Z",
+  "generated_at": "2026-11-30T23:58:57Z",
   "rates": [
     {
       "institution": "bcu",
       "institution_name": "Banco Central del Uruguay",
       "currency": "EUR",
-      "buy": "44.398132",
-      "sell": "44.398132",
+      "buy": "44.405619",
+      "sell": "44.405619",
       "rate_type": "official",
-      "quoted_at": "2026-11-27",
-      "fetched_at": "2026-11-30T10:59:08Z",
+      "quoted_at": "2026-11-30",
+      "fetched_at": "2026-11-30T23:58:57Z",
       "source_url": "https://cotizaciones.bcu.gub.uy/wscotizaciones/servlet/awsbcucotizaciones"
     },
     {
       "institution": "bcu",
       "institution_name": "Banco Central del Uruguay",
       "currency": "USD",
-      "buy": "40.613000",
-      "sell": "40.613000",
+      "buy": "40.784000",
+      "sell": "40.784000",
       "rate_type": "official",
-      "quoted_at": "2026-11-27",
-      "fetched_at": "2026-11-30T10:59:08Z",
+      "quoted_at": "2026-11-30",
+      "fetched_at": "2026-11-30T23:58:57Z",
       "source_url": "https://cotizaciones.bcu.gub.uy/wscotizaciones/servlet/awsbcucotizaciones"
     },
     {
@@ -32,40 +32,40 @@
       "sell": "47.00",
       "rate_type": "cash",
       "quoted_at": "2026-11-30",
-      "fetched_at": "2026-11-30T10:59:08Z",
+      "fetched_at": "2026-11-30T23:58:57Z",
       "source_url": "https://www.gales.com.uy/"
     },
     {
       "institution": "gales",
       "institution_name": "Gales",
       "currency": "USD",
-      "buy": "39.40",
-      "sell": "41.80",
+      "buy": "39.60",
+      "sell": "42.00",
       "rate_type": "cash",
       "quoted_at": "2026-11-30",
-      "fetched_at": "2026-11-30T10:59:08Z",
+      "fetched_at": "2026-11-30T23:58:57Z",
       "source_url": "https://www.gales.com.uy/"
     },
     {
       "institution": "itau",
       "institution_name": "Itau Uruguay",
       "currency": "EUR",
-      "buy": "42.40",
-      "sell": "46.80",
+      "buy": "42.30",
+      "sell": "46.70",
       "rate_type": "cash",
       "quoted_at": "2026-11-30",
-      "fetched_at": "2026-11-30T10:59:08Z",
+      "fetched_at": "2026-11-30T23:58:57Z",
       "source_url": "https://www.itau.com.uy/inst/aci/cotiz.xml"
     },
     {
       "institution": "itau",
       "institution_name": "Itau Uruguay",
       "currency": "USD",
-      "buy": "39.35",
-      "sell": "41.95",
+      "buy": "39.50",
+      "sell": "42.10",
       "rate_type": "cash",
       "quoted_at": "2026-11-30",
-      "fetched_at": "2026-11-30T10:59:08Z",
+      "fetched_at": "2026-11-30T23:58:57Z",
       "source_url": "https://www.itau.com.uy/inst/aci/cotiz.xml"
     },
     {
@@ -76,18 +76,18 @@
       "sell": "47.30",
       "rate_type": "cash",
       "quoted_at": "2026-11-30",
-      "fetched_at": "2026-11-30T10:59:08Z",
+      "fetched_at": "2026-11-30T23:58:57Z",
       "source_url": "https://www.cambiomatriz.com.uy/"
     },
     {
       "institution": "matriz",
       "institution_name": "Cambio Matriz",
       "currency": "USD",
-      "buy": "39.40",
-      "sell": "41.80",
+      "buy": "39.65",
+      "sell": "42.05",
       "rate_type": "cash",
       "quoted_at": "2026-11-30",
-      "fetched_at": "2026-11-30T10:59:08Z",
+      "fetched_at": "2026-11-30T23:58:57Z",
       "source_url": "https://www.cambiomatriz.com.uy/"
     },
     {
@@ -98,7 +98,7 @@
       "sell": "47.30",
       "rate_type": "cash",
       "quoted_at": "2026-11-30",
-      "fetched_at": "2026-11-30T10:59:08Z",
+      "fetched_at": "2026-11-30T23:58:57Z",
       "source_url": "https://www.varlix.com.uy/"
     },
     {
@@ -109,7 +109,7 @@
       "sell": "41.85",
       "rate_type": "cash",
       "quoted_at": "2026-11-30",
-      "fetched_at": "2026-11-30T10:59:08Z",
+      "fetched_at": "2026-11-30T23:58:57Z",
       "source_url": "https://www.varlix.com.uy/"
     }
   ],
