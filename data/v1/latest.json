@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T13:31:01Z",
+  "generated_at": "2026-12-03T16:15:38Z",
   "rates": [
     {
       "institution": "bcu",
       "institution_name": "Banco Central del Uruguay",
       "currency": "EUR",
-      "buy": "44.444878",
-      "sell": "44.444878",
+      "buy": "44.332486",
+      "sell": "44.332486",
       "rate_type": "official",
-      "quoted_at": "2026-12-01",
-      "fetched_at": "2026-12-02T13:31:01Z",
+      "quoted_at": "2026-12-02",
+      "fetched_at": "2026-12-03T16:15:38Z",
       "source_url": "https://cotizaciones.bcu.gub.uy/wscotizaciones/servlet/awsbcucotizaciones"
     },
     {
       "institution": "bcu",
       "institution_name": "Banco Central del Uruguay",
       "currency": "USD",
-      "buy": "40.914000",
-      "sell": "40.914000",
+      "buy": "40.916000",
+      "sell": "40.916000",
       "rate_type": "official",
-      "quoted_at": "2026-12-01",
-      "fetched_at": "2026-12-02T13:31:01Z",
+      "quoted_at": "2026-12-02",
+      "fetched_at": "2026-12-03T16:15:38Z",
       "source_url": "https://cotizaciones.bcu.gub.uy/wscotizaciones/servlet/awsbcucotizaciones"
     },
     {
@@ -31,8 +31,8 @@
       "buy": "43.00",
       "sell": "47.00",
       "rate_type": "cash",
-      "quoted_at": "2026-12-02",
-      "fetched_at": "2026-12-02T13:31:01Z",
+      "quoted_at": "2026-12-03",
+      "fetched_at": "2026-12-03T16:15:38Z",
       "source_url": "https://www.gales.com.uy/"
     },
     {
@@ -42,30 +42,30 @@
       "buy": "39.75",
       "sell": "42.15",
       "rate_type": "cash",
-      "quoted_at": "2026-12-02",
-      "fetched_at": "2026-12-02T13:31:01Z",
+      "quoted_at": "2026-12-03",
+      "fetched_at": "2026-12-03T16:15:38Z",
       "source_url": "https://www.gales.com.uy/"
     },
     {
       "institution": "itau",
       "institution_name": "Itau Uruguay",
       "currency": "EUR",
-      "buy": "42.25",
-      "sell": "46.85",
+      "buy": "42.30",
+      "sell": "46.70",
       "rate_type": "cash",
-      "quoted_at": "2026-12-02",
-      "fetched_at": "2026-12-02T13:31:01Z",
+      "quoted_at": "2026-12-03",
+      "fetched_at": "2026-12-03T16:15:38Z",
       "source_url": "https://www.itau.com.uy/inst/aci/cotiz.xml"
     },
     {
       "institution": "itau",
       "institution_name": "Itau Uruguay",
       "currency": "USD",
-      "buy": "39.65",
-      "sell": "42.25",
+      "buy": "39.90",
+      "sell": "42.20",
       "rate_type": "cash",
-      "quoted_at": "2026-12-02",
-      "fetched_at": "2026-12-02T13:31:01Z",
+      "quoted_at": "2026-12-03",
+      "fetched_at": "2026-12-03T16:15:38Z",
       "source_url": "https://www.itau.com.uy/inst/aci/cotiz.xml"
     },
     {
@@ -75,19 +75,19 @@
       "buy": "43.30",
       "sell": "47.30",
       "rate_type": "cash",
-      "quoted_at": "2026-12-02",
-      "fetched_at": "2026-12-02T13:31:01Z",
+      "quoted_at": "2026-12-03",
+      "fetched_at": "2026-12-03T16:15:38Z",
       "source_url": "https://www.cambiomatriz.com.uy/"
     },
     {
       "institution": "matriz",
       "institution_name": "Cambio Matriz",
       "currency": "USD",
-      "buy": "39.75",
-      "sell": "42.15",
+      "buy": "39.80",
+      "sell": "42.20",
       "rate_type": "cash",
-      "quoted_at": "2026-12-02",
-      "fetched_at": "2026-12-02T13:31:01Z",
+      "quoted_at": "2026-12-03",
+      "fetched_at": "2026-12-03T16:15:38Z",
       "source_url": "https://www.cambiomatriz.com.uy/"
     },
     {
@@ -97,8 +97,8 @@
       "buy": "43.30",
       "sell": "47.30",
       "rate_type": "cash",
-      "quoted_at": "2026-12-02",
-      "fetched_at": "2026-12-02T13:31:01Z",
+      "quoted_at": "2026-12-03",
+      "fetched_at": "2026-12-03T16:15:38Z",
       "source_url": "https://www.varlix.com.uy/"
     },
     {
@@ -108,13 +108,13 @@
       "buy": "39.45",
       "sell": "41.85",
       "rate_type": "cash",
-      "quoted_at": "2026-12-02",
-      "fetched_at": "2026-12-02T13:31:01Z",
+      "quoted_at": "2026-12-03",
+      "fetched_at": "2026-12-03T16:15:38Z",
       "source_url": "https://www.varlix.com.uy/"
     }
   ],
   "failures": {
-    "bbva": "HTTPError: HTTP Error 403: Forbidden",
+    "bbva": "TimeoutError: The read operation timed out",
     "brou": "ValueError: BROU: could not find render token or portlet instance"
   }
 }
