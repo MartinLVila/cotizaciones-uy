@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T00:54:25Z",
+  "generated_at": "2026-12-07T09:24:11Z",
   "rates": [
     {
       "institution": "bcu",
@@ -10,7 +10,7 @@
       "sell": "44.655339",
       "rate_type": "official",
       "quoted_at": "2026-12-04",
-      "fetched_at": "2026-12-07T00:54:25Z",
+      "fetched_at": "2026-12-07T09:24:11Z",
       "source_url": "https://cotizaciones.bcu.gub.uy/wscotizaciones/servlet/awsbcucotizaciones"
     },
     {
@@ -21,7 +21,7 @@
       "sell": "41.233000",
       "rate_type": "official",
       "quoted_at": "2026-12-04",
-      "fetched_at": "2026-12-07T00:54:25Z",
+      "fetched_at": "2026-12-07T09:24:11Z",
       "source_url": "https://cotizaciones.bcu.gub.uy/wscotizaciones/servlet/awsbcucotizaciones"
     },
     {
@@ -31,8 +31,8 @@
       "buy": "42.40",
       "sell": "47.10",
       "rate_type": "cash",
-      "quoted_at": "2026-12-06",
-      "fetched_at": "2026-12-07T00:54:25Z",
+      "quoted_at": "2026-12-07",
+      "fetched_at": "2026-12-07T09:24:11Z",
       "source_url": "https://www.itau.com.uy/inst/aci/cotiz.xml"
     },
     {
@@ -42,8 +42,8 @@
       "buy": "39.90",
       "sell": "42.50",
       "rate_type": "cash",
-      "quoted_at": "2026-12-06",
-      "fetched_at": "2026-12-07T00:54:25Z",
+      "quoted_at": "2026-12-07",
+      "fetched_at": "2026-12-07T09:24:11Z",
       "source_url": "https://www.itau.com.uy/inst/aci/cotiz.xml"
     },
     {
@@ -54,7 +54,7 @@
       "sell": "47.30",
       "rate_type": "cash",
       "quoted_at": "2026-12-07",
-      "fetched_at": "2026-12-07T00:54:25Z",
+      "fetched_at": "2026-12-07T09:24:11Z",
       "source_url": "https://www.cambiomatriz.com.uy/"
     },
     {
@@ -65,7 +65,7 @@
       "sell": "42.50",
       "rate_type": "cash",
       "quoted_at": "2026-12-07",
-      "fetched_at": "2026-12-07T00:54:25Z",
+      "fetched_at": "2026-12-07T09:24:11Z",
       "source_url": "https://www.cambiomatriz.com.uy/"
     },
     {
@@ -76,7 +76,7 @@
       "sell": "47.30",
       "rate_type": "cash",
       "quoted_at": "2026-12-07",
-      "fetched_at": "2026-12-07T00:54:25Z",
+      "fetched_at": "2026-12-07T09:24:11Z",
       "source_url": "https://www.varlix.com.uy/"
     },
     {
@@ -87,7 +87,7 @@
       "sell": "41.85",
       "rate_type": "cash",
       "quoted_at": "2026-12-07",
-      "fetched_at": "2026-12-07T00:54:25Z",
+      "fetched_at": "2026-12-07T09:24:11Z",
       "source_url": "https://www.varlix.com.uy/"
     }
   ],
