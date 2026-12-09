@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T21:43:11Z",
+  "generated_at": "2026-12-09T06:22:59Z",
   "rates": [
     {
       "institution": "bcu",
@@ -10,7 +10,7 @@
       "sell": "44.927195",
       "rate_type": "official",
       "quoted_at": "2026-12-08",
-      "fetched_at": "2026-12-08T21:43:11Z",
+      "fetched_at": "2026-12-09T06:22:59Z",
       "source_url": "https://cotizaciones.bcu.gub.uy/wscotizaciones/servlet/awsbcucotizaciones"
     },
     {
@@ -21,7 +21,7 @@
       "sell": "41.358000",
       "rate_type": "official",
       "quoted_at": "2026-12-08",
-      "fetched_at": "2026-12-08T21:43:11Z",
+      "fetched_at": "2026-12-09T06:22:59Z",
       "source_url": "https://cotizaciones.bcu.gub.uy/wscotizaciones/servlet/awsbcucotizaciones"
     },
     {
@@ -31,8 +31,8 @@
       "buy": "43.35",
       "sell": "47.35",
       "rate_type": "cash",
-      "quoted_at": "2026-12-08",
-      "fetched_at": "2026-12-08T21:43:11Z",
+      "quoted_at": "2026-12-09",
+      "fetched_at": "2026-12-09T06:22:59Z",
       "source_url": "https://www.gales.com.uy/"
     },
     {
@@ -42,8 +42,8 @@
       "buy": "40.15",
       "sell": "42.55",
       "rate_type": "cash",
-      "quoted_at": "2026-12-08",
-      "fetched_at": "2026-12-08T21:43:11Z",
+      "quoted_at": "2026-12-09",
+      "fetched_at": "2026-12-09T06:22:59Z",
       "source_url": "https://www.gales.com.uy/"
     },
     {
@@ -54,7 +54,7 @@
       "sell": "47.40",
       "rate_type": "cash",
       "quoted_at": "2026-12-08",
-      "fetched_at": "2026-12-08T21:43:11Z",
+      "fetched_at": "2026-12-09T06:22:59Z",
       "source_url": "https://www.itau.com.uy/inst/aci/cotiz.xml"
     },
     {
@@ -65,7 +65,7 @@
       "sell": "42.75",
       "rate_type": "cash",
       "quoted_at": "2026-12-08",
-      "fetched_at": "2026-12-08T21:43:11Z",
+      "fetched_at": "2026-12-09T06:22:59Z",
       "source_url": "https://www.itau.com.uy/inst/aci/cotiz.xml"
     },
     {
@@ -75,8 +75,8 @@
       "buy": "43.30",
       "sell": "47.30",
       "rate_type": "cash",
-      "quoted_at": "2026-12-08",
-      "fetched_at": "2026-12-08T21:43:11Z",
+      "quoted_at": "2026-12-09",
+      "fetched_at": "2026-12-09T06:22:59Z",
       "source_url": "https://www.cambiomatriz.com.uy/"
     },
     {
@@ -86,8 +86,8 @@
       "buy": "40.15",
       "sell": "42.55",
       "rate_type": "cash",
-      "quoted_at": "2026-12-08",
-      "fetched_at": "2026-12-08T21:43:11Z",
+      "quoted_at": "2026-12-09",
+      "fetched_at": "2026-12-09T06:22:59Z",
       "source_url": "https://www.cambiomatriz.com.uy/"
     },
     {
@@ -97,8 +97,8 @@
       "buy": "43.20",
       "sell": "47.20",
       "rate_type": "cash",
-      "quoted_at": "2026-12-08",
-      "fetched_at": "2026-12-08T21:43:11Z",
+      "quoted_at": "2026-12-09",
+      "fetched_at": "2026-12-09T06:22:59Z",
       "source_url": "https://www.varlix.com.uy/"
     },
     {
@@ -108,8 +108,8 @@
       "buy": "39.90",
       "sell": "42.40",
       "rate_type": "cash",
-      "quoted_at": "2026-12-08",
-      "fetched_at": "2026-12-08T21:43:11Z",
+      "quoted_at": "2026-12-09",
+      "fetched_at": "2026-12-09T06:22:59Z",
       "source_url": "https://www.varlix.com.uy/"
     }
   ],
