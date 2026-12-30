@@ -1,27 +1,49 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T10:15:50Z",
+  "generated_at": "2026-12-30T18:14:28Z",
   "rates": [
+    {
+      "institution": "bcu",
+      "institution_name": "Banco Central del Uruguay",
+      "currency": "EUR",
+      "buy": "44.081335",
+      "sell": "44.081335",
+      "rate_type": "official",
+      "quoted_at": "2026-12-29",
+      "fetched_at": "2026-12-30T18:14:28Z",
+      "source_url": "https://cotizaciones.bcu.gub.uy/wscotizaciones/servlet/awsbcucotizaciones"
+    },
+    {
+      "institution": "bcu",
+      "institution_name": "Banco Central del Uruguay",
+      "currency": "USD",
+      "buy": "41.461000",
+      "sell": "41.461000",
+      "rate_type": "official",
+      "quoted_at": "2026-12-29",
+      "fetched_at": "2026-12-30T18:14:28Z",
+      "source_url": "https://cotizaciones.bcu.gub.uy/wscotizaciones/servlet/awsbcucotizaciones"
+    },
     {
       "institution": "gales",
       "institution_name": "Gales",
       "currency": "EUR",
-      "buy": "42.70",
-      "sell": "46.70",
+      "buy": "42.50",
+      "sell": "46.50",
       "rate_type": "cash",
       "quoted_at": "2026-12-30",
-      "fetched_at": "2026-12-30T10:15:50Z",
+      "fetched_at": "2026-12-30T18:14:28Z",
       "source_url": "https://www.gales.com.uy/"
     },
     {
       "institution": "gales",
       "institution_name": "Gales",
       "currency": "USD",
-      "buy": "40.25",
-      "sell": "42.65",
+      "buy": "40.15",
+      "sell": "42.55",
       "rate_type": "cash",
       "quoted_at": "2026-12-30",
-      "fetched_at": "2026-12-30T10:15:50Z",
+      "fetched_at": "2026-12-30T18:14:28Z",
       "source_url": "https://www.gales.com.uy/"
     },
     {
@@ -29,21 +51,21 @@
       "institution_name": "Itau Uruguay",
       "currency": "EUR",
       "buy": "41.95",
-      "sell": "46.50",
+      "sell": "46.25",
       "rate_type": "cash",
       "quoted_at": "2026-12-30",
-      "fetched_at": "2026-12-30T10:15:50Z",
+      "fetched_at": "2026-12-30T18:14:28Z",
       "source_url": "https://www.itau.com.uy/inst/aci/cotiz.xml"
     },
     {
       "institution": "itau",
       "institution_name": "Itau Uruguay",
       "currency": "USD",
-      "buy": "40.15",
-      "sell": "42.75",
+      "buy": "40.25",
+      "sell": "42.55",
       "rate_type": "cash",
       "quoted_at": "2026-12-30",
-      "fetched_at": "2026-12-30T10:15:50Z",
+      "fetched_at": "2026-12-30T18:14:28Z",
       "source_url": "https://www.itau.com.uy/inst/aci/cotiz.xml"
     },
     {
@@ -54,46 +76,45 @@
       "sell": "47.20",
       "rate_type": "cash",
       "quoted_at": "2026-12-30",
-      "fetched_at": "2026-12-30T10:15:50Z",
+      "fetched_at": "2026-12-30T18:14:28Z",
       "source_url": "https://www.cambiomatriz.com.uy/"
     },
     {
       "institution": "matriz",
       "institution_name": "Cambio Matriz",
       "currency": "USD",
-      "buy": "40.30",
-      "sell": "42.70",
+      "buy": "40.15",
+      "sell": "42.55",
       "rate_type": "cash",
       "quoted_at": "2026-12-30",
-      "fetched_at": "2026-12-30T10:15:50Z",
+      "fetched_at": "2026-12-30T18:14:28Z",
       "source_url": "https://www.cambiomatriz.com.uy/"
     },
     {
       "institution": "varlix",
       "institution_name": "Varlix",
       "currency": "EUR",
-      "buy": "42.60",
-      "sell": "46.60",
+      "buy": "42.70",
+      "sell": "46.70",
       "rate_type": "cash",
       "quoted_at": "2026-12-30",
-      "fetched_at": "2026-12-30T10:15:50Z",
+      "fetched_at": "2026-12-30T18:14:28Z",
       "source_url": "https://www.varlix.com.uy/"
     },
     {
       "institution": "varlix",
       "institution_name": "Varlix",
       "currency": "USD",
-      "buy": "39.85",
-      "sell": "42.75",
+      "buy": "40.10",
+      "sell": "42.60",
       "rate_type": "cash",
       "quoted_at": "2026-12-30",
-      "fetched_at": "2026-12-30T10:15:50Z",
+      "fetched_at": "2026-12-30T18:14:28Z",
       "source_url": "https://www.varlix.com.uy/"
     }
   ],
   "failures": {
-    "bbva": "TimeoutError: The read operation timed out",
-    "bcu": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+    "bbva": "HTTPError: HTTP Error 403: Forbidden",
     "brou": "ValueError: BROU: could not find render token or portlet instance"
   }
 }
