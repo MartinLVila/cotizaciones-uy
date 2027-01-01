@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T02:24:21Z",
+  "generated_at": "2027-01-01T10:39:20Z",
   "rates": [
     {
       "institution": "gales",
@@ -10,7 +10,7 @@
       "sell": "46.50",
       "rate_type": "cash",
       "quoted_at": "2027-01-01",
-      "fetched_at": "2027-01-01T02:24:21Z",
+      "fetched_at": "2027-01-01T10:39:20Z",
       "source_url": "https://www.gales.com.uy/"
     },
     {
@@ -21,7 +21,7 @@
       "sell": "42.55",
       "rate_type": "cash",
       "quoted_at": "2027-01-01",
-      "fetched_at": "2027-01-01T02:24:21Z",
+      "fetched_at": "2027-01-01T10:39:20Z",
       "source_url": "https://www.gales.com.uy/"
     },
     {
@@ -31,8 +31,8 @@
       "buy": "41.85",
       "sell": "46.15",
       "rate_type": "cash",
-      "quoted_at": "2026-12-31",
-      "fetched_at": "2027-01-01T02:24:21Z",
+      "quoted_at": "2027-01-01",
+      "fetched_at": "2027-01-01T10:39:20Z",
       "source_url": "https://www.itau.com.uy/inst/aci/cotiz.xml"
     },
     {
@@ -42,8 +42,8 @@
       "buy": "40.00",
       "sell": "42.60",
       "rate_type": "cash",
-      "quoted_at": "2026-12-31",
-      "fetched_at": "2027-01-01T02:24:21Z",
+      "quoted_at": "2027-01-01",
+      "fetched_at": "2027-01-01T10:39:20Z",
       "source_url": "https://www.itau.com.uy/inst/aci/cotiz.xml"
     },
     {
@@ -54,7 +54,7 @@
       "sell": "47.20",
       "rate_type": "cash",
       "quoted_at": "2027-01-01",
-      "fetched_at": "2027-01-01T02:24:21Z",
+      "fetched_at": "2027-01-01T10:39:20Z",
       "source_url": "https://www.cambiomatriz.com.uy/"
     },
     {
@@ -65,7 +65,7 @@
       "sell": "42.55",
       "rate_type": "cash",
       "quoted_at": "2027-01-01",
-      "fetched_at": "2027-01-01T02:24:21Z",
+      "fetched_at": "2027-01-01T10:39:20Z",
       "source_url": "https://www.cambiomatriz.com.uy/"
     },
     {
@@ -76,7 +76,7 @@
       "sell": "46.50",
       "rate_type": "cash",
       "quoted_at": "2027-01-01",
-      "fetched_at": "2027-01-01T02:24:21Z",
+      "fetched_at": "2027-01-01T10:39:20Z",
       "source_url": "https://www.varlix.com.uy/"
     },
     {
@@ -87,7 +87,7 @@
       "sell": "42.80",
       "rate_type": "cash",
       "quoted_at": "2027-01-01",
-      "fetched_at": "2027-01-01T02:24:21Z",
+      "fetched_at": "2027-01-01T10:39:20Z",
       "source_url": "https://www.varlix.com.uy/"
     }
   ],
